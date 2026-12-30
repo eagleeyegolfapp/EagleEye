@@ -43,24 +43,23 @@
     <header class="legal-hero">
       <p class="kicker">Legal</p>
       <h1>EagleEye Privacy Policy</h1>
-      <p class="meta">Last updated: August 23, 2026</p>
+      <p class="meta">Last updated: December 30, 2026</p>
     </header>
 
     <article class="legal">
       <div class="card" style="margin-bottom: 1.5rem">
         <p style="margin:0">
-          EagleEye (“the App”) is a personal golf scoring and stats app.
-          This policy explains what information is used when you use EagleEye
-          on iPhone (and related Apple platforms where offered).
+          EagleEye (“the App”) is a personal golf scoring and stats app. This policy explains what information is used when you use EagleEye on iPhone (and related Apple platforms where offered).
         </p>
       </div>
 
       <h2>1. Summary</h2>
       <ul>
         <li>Your rounds, courses, practice logs, goals, and settings are stored <strong>on your device</strong>.</li>
-        <li>EagleEye does <strong>not</strong> require you to create an EagleEye account.</li>
+        <li>Your rounds and stats stay on your iPhone unless you choose to export or share them, or you back up your device.</li>
+        <li>EagleEye has no sign-in. EagleEye does not create an account or a personal profile for you.</li>
         <li>EagleEye does <strong>not</strong> operate a cloud service that hosts your scorecards for us.</li>
-        <li>Optional features may use Location, Camera, Photos, or the network when <strong>you</strong> use them.</li>
+        <li>Features may use Location, Camera, Photos, or the network when you use them. Opening or adding some courses connects to the internet automatically to load course details, as described in section 5.</li>
         <li>Optional in‑app purchases are processed by <strong>Apple</strong>.</li>
       </ul>
 
@@ -74,9 +73,7 @@
         <li>Local backups and recovery snapshots created by the App</li>
       </ul>
       <p>
-        This information stays on your device unless <strong>you</strong> export it, share it,
-        back up your device (for example iCloud Backup of the device), or send it through
-        Apple or third-party share sheets you choose.
+        This information stays on your device unless you export it, share it, back up your device (for example iCloud Backup of the device), or send it through Apple or third-party share sheets you choose.
       </p>
 
       <h2>3. Information you may share deliberately</h2>
@@ -88,8 +85,7 @@
         <li>Send files to other apps (Mail, Files, AI apps, etc.) using the system share sheet</li>
       </ul>
       <p>
-        Those destinations have their own privacy practices. EagleEye does not control
-        what a recipient or another app does with content you send.
+        Those destinations have their own privacy practices. EagleEye does not control what a recipient or another app does with content you send.
       </p>
 
       <h2>4. Optional permissions</h2>
@@ -104,92 +100,96 @@
         <li>Optional learning of a course area pin from play (to help suggest nearby courses later)</li>
       </ul>
       <p>
-        Location is <strong>not required</strong> to start a round, enter scores, or use core tracking.
-        You can deny Location and still use the App.
+        Location is not required to start a round, enter scores, or use core tracking. You can deny Location and still use the App.
       </p>
 
       <h3>Camera</h3>
       <p>
-        If you allow Camera, it is used only when you choose to photograph a paper scorecard
-        for on-device text recognition (OCR) to help import course/scorecard details you can edit.
+        If you allow Camera, it is used only when you choose to photograph a paper scorecard for on-device text recognition (OCR) to help import course/scorecard details you can edit.
       </p>
 
       <h3>Photos</h3>
       <p>If you allow Photos access, EagleEye may:</p>
       <ul>
-        <li>Read a scorecard image <strong>you select</strong> for on-device OCR import</li>
-        <li>Save images <strong>you request</strong> (for example a round snapshot) to your library</li>
+        <li>Read a scorecard image you select for on-device OCR import</li>
+        <li>Save images you request (for example a round snapshot) to your library</li>
       </ul>
       <p>EagleEye does not browse your photo library in the background.</p>
 
       <h3>Notifications</h3>
       <p>
-        If you allow notifications, EagleEye may send <strong>local</strong> notifications
-        (for example unfinished round reminders, flyover map status, or goal-related alerts you enable).
-        These are scheduled on your device according to your Settings in the App.
+        If you allow notifications, EagleEye may send local notifications (for example unfinished round reminders, flyover map status, or goal-related alerts you enable). These are scheduled on your device according to your Settings in the App.
       </p>
 
-      <h2>5. Network services (optional features)</h2>
+      <h2>5. Network services and offline use</h2>
       <p>
-        When a feature needs the internet, your device may contact third-party services.
-        Those services receive only what is needed for the request (for example a place name
-        or approximate location for weather). EagleEye does not sell your data.
+        When a feature needs the internet, your device may contact third-party services. Those services receive what is needed for the request (for example a place name or approximate location for weather). Every web request also exposes your iPhone’s IP address to the server that receives it, along with standard request headers such as the one identifying the app or software making the request. EagleEye does not sell your data.
       </p>
       <ul>
-        <li><strong>Weather:</strong> Open-Meteo (or similar weather API used by the App) for conditions snapshots.</li>
-        <li><strong>Course search:</strong> an on-device US course pack. Adding a course may request a live scorecard so the holes fill in. Results you add stay in your private local library. EagleEye never asks you to create an account or log in — with us or with anyone else — to search or add a course.</li>
-        <li><strong>Flyover / maps:</strong> public map data is used to draw hole layouts; the satellite picture may use Apple MapKit. You never sign in. Map data © OpenStreetMap contributors where applicable.</li>
+        <li><strong>Weather:</strong> Open-Meteo (or similar weather API used by the App) for conditions snapshots. Open-Meteo’s weather service takes the latitude and longitude of the location requested. Open-Meteo says it may collect IP addresses and keep server logs, which may contain geographical coordinates, for up to 90 days (<a href="https://open-meteo.com/en/terms">Open-Meteo Terms &amp; Privacy</a>).</li>
+        <li><strong>Course search:</strong> an on-device US course pack. Your initial course search uses the course list stored on your iPhone. Results you add stay in your private local library. EagleEye never asks you to create an account or log in — with us or with anyone else — to search or add a course.</li>
+        <li><strong>Live course lookup (OpenGolfAPI):</strong> When you open or add a course whose scorecard on your iPhone is incomplete (for example, it has no tee details), EagleEye sends a lookup for that course to OpenGolfAPI at api.opengolfapi.org. OpenGolfAPI is a third-party service that provides golf course data. EagleEye uses it to load the course’s hole pars, tee names, yardages, course rating, and slope. The lookup sends only the course name. It does not send your location, your scores, or anything else about you. These live lookups do not use a developer key, and you do not need to sign in to OpenGolfAPI. OpenGolfAPI says that its server logs record the IP address, the User-Agent, the requested path, and the time, and that it keeps those logs for 30 days and then deletes them. It says it uses IP addresses to enforce request limits (<a href="https://courses.opengolfapi.org/legal/privacy">OpenGolfAPI Privacy Policy</a>).</li>
+        <li><strong>Flyover / maps:</strong> public OpenStreetMap map data is used to draw hole layouts. If a course does not already have a hole map, EagleEye asks OpenStreetMap for map data to pair with the course. The satellite picture may use Apple MapKit. You never sign in. Map data © OpenStreetMap contributors where applicable.</li>
         <li><strong>Course invite links:</strong> If you share a course, a short-lived or hosted web page may be used so Messages can show a preview; opening the link can hand off into EagleEye on devices that have the App.</li>
+        <li><strong>Referrals:</strong> If you use a valid referral, the referral on this iPhone selects the introductory unlock. EagleEye allows one referral per iPhone.</li>
       </ul>
+
+      <h3>When EagleEye needs a connection</h3>
+      <p>EagleEye needs an internet connection for:</p>
+      <ul>
+        <li>Loading tee details for some courses, from OpenGolfAPI.</li>
+        <li>Downloading new hole maps.</li>
+        <li>Loading satellite imagery.</li>
+        <li>Loading weather conditions.</li>
+        <li>Apple in-app purchases.</li>
+      </ul>
+      <p>The following work without an internet connection:</p>
+      <ul>
+        <li>Scoring rounds and viewing your stats.</li>
+        <li>Saved rounds.</li>
+        <li>Course search in the built-in course list.</li>
+        <li>Scorecards included with the App.</li>
+        <li>Scanning a paper scorecard, which uses text recognition on your iPhone.</li>
+      </ul>
+      <p>
+        If you are offline and a course has no tee details on your iPhone, you can type in the tees or scan a scorecard.
+      </p>
       <p>Third parties process data under their own privacy policies.</p>
 
       <h2>6. Purchases</h2>
       <p>
-        Optional unlocks are sold as Apple In-App Purchases. Payment is processed by Apple.
-        EagleEye receives an entitlement signal from Apple’s systems (for example that a
-        non-consumable was purchased or restored) so the App can unlock features.
-        EagleEye does not receive your full credit card number.
+        Optional unlocks are sold as Apple In-App Purchases. Payment is processed by Apple. EagleEye receives an entitlement signal from Apple’s systems (for example that a non-consumable was purchased or restored) so the App can unlock features. EagleEye does not receive your full credit card number.
       </p>
       <p>
-        Free trial limits (finished rounds / completed holes) may be stored on your device
-        so the trial cannot be reset simply by deleting finished rounds. That counter is for
-        app functionality, not advertising.
+        Free trial limits (finished rounds / completed holes) may be stored on your device so the trial cannot be reset simply by deleting finished rounds. That counter is for app functionality, not advertising.
       </p>
 
       <h2>7. Analytics, advertising, and tracking</h2>
-      <ul>
-        <li>EagleEye is not designed to track you across other companies’ apps and websites.</li>
-        <li>EagleEye does not include third-party advertising SDKs.</li>
-        <li>EagleEye does not sell your personal information.</li>
-      </ul>
       <p>
-        If Apple provides crash or performance reports through your system settings or
-        App Store Connect, those are handled under Apple’s processes and your device settings.
+        EagleEye is not designed to track you across other companies’ apps and websites. EagleEye does not include third-party advertising SDKs. EagleEye does not sell your personal information.
+      </p>
+      <p>
+        If Apple provides crash or performance reports through your system settings or App Store Connect, those are handled under Apple’s processes and your device settings.
       </p>
 
       <h2>8. Children</h2>
       <p>
-        EagleEye is a general golf utility, not directed at children under 13.
-        Do not use the App if you are not allowed to under the laws of your region.
+        EagleEye is a general golf utility, not directed at children under 13. Do not use the App if you are not allowed to under the laws of your region.
       </p>
 
       <h2>9. Data retention and deletion</h2>
-      <ul>
-        <li>You can delete rounds, courses, and other items in the App.</li>
-        <li>You can clear app data using in-app data tools where provided, or by deleting the App (which removes local app data, subject to any device backups you keep).</li>
-        <li>Device backups (for example iCloud or computer backups) are controlled by you and Apple, not by an EagleEye cloud account.</li>
-      </ul>
+      <p>
+        You can delete rounds, courses, and other items in the App. You can clear app data using in-app data tools where provided, or by deleting the App (which removes local app data, subject to any device backups you keep). Device backups (for example iCloud or computer backups) are controlled by you and Apple, not by an EagleEye cloud account. Deleting data in EagleEye or deleting the App does not delete logs or shared content held by third parties; those are handled under their own policies.
+      </p>
 
       <h2>10. International users</h2>
       <p>
-        The App is used on your device wherever you are. Optional network requests go to
-        whatever regions those service providers operate in.
+        The App is used on your device wherever you are. Network requests go to whatever regions those service providers operate in.
       </p>
 
       <h2>11. Changes to this policy</h2>
       <p>
-        We may update this page from time to time. The “Last updated” date at the top will change.
-        Continued use of the App after updates means you accept the revised policy.
+        We may update this page from time to time. The “Last updated” date at the top will change. Continued use of the App after updates means you accept the revised policy.
       </p>
 
       <h2>12. Contact</h2>
@@ -200,8 +200,19 @@
       </p>
       <p>
         Support page:
-        <a href="support.html">EagleEye Support</a>
+        <br />
+        <a href="https://eagleeyelabsllc.com/golf/support.html">EagleEye Support</a>
       </p>
+
+      <h2>13. Data sources and attribution</h2>
+      <ul>
+        <li>Course index: © OpenStreetMap contributors (<a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>) via OpenGolfAPI — <a href="https://opengolfapi.org/attribution">https://opengolfapi.org/attribution</a></li>
+        <li>Bundled scorecards: <a href="https://lukeheide.com/sports/yardage-hub">yardage-hub</a> (lukeheide.com/sports/yardage-hub), including OpenStreetMap data, © OpenStreetMap contributors, ODbL.</li>
+        <li>Live scorecards: OpenGolfAPI.</li>
+        <li>Hole maps: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</li>
+      </ul>
+      <p>These notes are also shown in the App under Settings → Licensing notes.</p>
+      <p>EagleEye Golf App — an EagleEye Labs LLC product. This page is for transparency and is not formal legal advice.</p>
     </article>
   </main>
 
